@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>GitHub Profile Finder</h1>
+    <p class="lead">Search GitHub users and view profile details and repositories.</p>
+  </header>
+
+  <main class="content">
+    <section class="search">
+      <form id="search-form" aria-label="Search GitHub user">
+        <input id="username" name="username" type="search" placeholder="Enter GitHub username" autocomplete="off" required />
+        <button type="submit">Search</button>
+      </form>
+      <p class="hint">Tip: press Enter to search. This app uses the public GitHub API (rate limits apply).</p>
+    </section>
+
+    <section id="status" class="status" aria-live="polite"></section>
+
+    <section id="profile-area" class="profile-area hidden">
+      <aside id="profile-card" class="profile-card" role="region" aria-label="Profile">
+        <!-- populated by JS -->
+      </aside>
+
+      <div id="repos" class="repos" role="region" aria-label="Repositories">
+        <h2>Repositories</h2>
+        <ul id="repo-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with HTML, CSS, and JavaScript • <a href="https://github.com/kalimireddyreshma/GitHub-Profile-Finder">Source</a></p>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
