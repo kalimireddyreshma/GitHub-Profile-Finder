@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>GitHub Profile Finder</h1>
+            <p>Search for GitHub users and view their profiles</p>
+        </div>
+
+        <div class="search-section">
+            <input 
+                type="text" 
+                id="searchInput" 
+                class="search-input" 
+                placeholder="Enter GitHub username..."
+                aria-label="Search GitHub user"
+            >
+            <button id="searchBtn" class="search-btn">Search</button>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+        <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+            <div class="spinner"></div>
+            <p>Loading profile...</p>
+        </div>
+
+        <div id="profileCard" class="profile-card" style="display: none;">
+            <div class="profile-header">
+                <img id="profileImage" src="" alt="Profile" class="profile-image">
+                <div class="profile-info">
+                    <h2 id="profileName"></h2>
+                    <p id="profileUsername" class="username"></p>
+                    <p id="profileBio" class="bio"></p>
+                </div>
+            </div>
+
+            <div class="profile-stats">
+                <div class="stat">
+                    <span class="stat-label">Followers</span>
+                    <span id="followers" class="stat-value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Following</span>
+                    <span id="following" class="stat-value">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Public Repos</span>
+                    <span id="publicRepos" class="stat-value">0</span>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <div class="detail-item" id="locationItem" style="display: none;">
+                    <span class="detail-label">📍 Location:</span>
+                    <span id="location"></span>
+                </div>
+                <div class="detail-item" id="companyItem" style="display: none;">
+                    <span class="detail-label">🏢 Company:</span>
+                    <span id="company"></span>
+                </div>
+                <div class="detail-item" id="blogItem" style="display: none;">
+                    <span class="detail-label">🌐 Website:</span>
+                    <a id="blog" target="_blank"></a>
+                </div>
+                <div class="detail-item" id="twitterItem" style="display: none;">
+                    <span class="detail-label">𝕏 Twitter:</span>
+                    <a id="twitter" target="_blank"></a>
+                </div>
+            </div>
+
+            <div class="profile-links">
+                <a id="profileLink" href="" target="_blank" class="btn btn-primary">View on GitHub</a>
+            </div>
+        </div>
+
+        <div id="repositoriesSection" class="repositories-section" style="display: none;">
+            <h3>Top Repositories</h3>
+            <div id="repositoriesList" class="repositories-list"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
