@@ -1,31 +1,56 @@
-# OS files
 .DS_Store
 Thumbs.db
 *.swp
 *.swo
 *~
 
-# IDE
+# IDE/editor
 .vscode/
 .idea/
 *.sublime-project
 *.sublime-workspace
 
-# Dependencies (if you add npm packages later)
+# Node / package manager
 node_modules/
 package-lock.json
 yarn.lock
+.pnpm-store/
+.pnp.*
 
-# Build files (if you add a build tool)
+# Build / caches
 dist/
 build/
 .cache/
+.vite/
+.parcel-cache/
+.next/
+.out/
+.nuxt/
+.docusaurus/
+.svelte-kit/
 
 # Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
+yarn-error.log*
 
-# Environment
+# Coverage / test artifacts
+coverage/
+*.lcov
+.nyc_output/
+
+# Runtime / env
 .env
 .env.local
+.env.*        # ignore other env files to avoid leaking secrets
+!.env.example # keep example if you include one
+
+# Misc
+*.tgz
+*.pid
+*.seed
+
+# Editor/test runner artifacts
+.vscode-test/
+*.tsbuildinfo
